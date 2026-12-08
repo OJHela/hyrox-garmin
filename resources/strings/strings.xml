@@ -1,0 +1,22 @@
+<strings>
+    <string id="AppName">HYROX Pro</string>
+    <string id="SetRoxzone">Roxzone omana osuutena</string>
+    <string id="SetStep">Askelpituus (cm)</string>
+    <string id="SetRunDist">Juoksuosuuden pituus (m)</string>
+    <string id="SetPaceSrc">Vauhdin lähde</string>
+    <string id="SrcAuto">Automaattinen</string>
+    <string id="SrcCadence">Kadenssi x askel</string>
+    <string id="FitRunNo">Juoksu nro</string>
+    <string id="FitStationNo">Asema nro</string>
+    <string id="FitLapDist">Arvioitu matka</string>
+    <string id="FitSpeed">Arvioitu nopeus</string>
+    <string id="FitRunTotal">Juoksut yhteensä</string>
+    <string id="FitStationTotal">Asemat yhteensä</string>
+    <string id="FitRoxTotal">Roxzone yhteensä</string>
+    <string id="FitStep">Kalibroitu askelpituus</string>
+    <string id="FitUnitNone"> </string>
+    <string id="FitUnitM">m</string>
+    <string id="FitUnitKmh">km/h</string>
+    <string id="FitUnitMin">min</string>
+    <string id="FitUnitCm">cm</string>
+</strings>

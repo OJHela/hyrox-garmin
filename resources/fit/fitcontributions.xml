@@ -1,0 +1,20 @@
+<resources>
+    <fitContributions>
+        <fitField id="0" displayInChart="false" displayInActivityLaps="true" sortOrder="0" precision="0"
+            dataLabel="@Strings.FitRunNo" unitLabel="@Strings.FitUnitNone" />
+        <fitField id="1" displayInChart="false" displayInActivityLaps="true" sortOrder="1" precision="0"
+            dataLabel="@Strings.FitStationNo" unitLabel="@Strings.FitUnitNone" />
+        <fitField id="2" displayInChart="false" displayInActivityLaps="true" sortOrder="2" precision="0"
+            dataLabel="@Strings.FitLapDist" unitLabel="@Strings.FitUnitM" />
+        <fitField id="3" displayInChart="true" sortOrder="3" precision="1"
+            chartTitle="@Strings.FitSpeed" dataLabel="@Strings.FitSpeed" unitLabel="@Strings.FitUnitKmh" fillColor="#00C853" />
+        <fitField id="4" displayInActivitySummary="true" sortOrder="4" precision="1"
+            dataLabel="@Strings.FitRunTotal" unitLabel="@Strings.FitUnitMin" />
+        <fitField id="5" displayInActivitySummary="true" sortOrder="5" precision="1"
+            dataLabel="@Strings.FitStationTotal" unitLabel="@Strings.FitUnitMin" />
+        <fitField id="6" displayInActivitySummary="true" sortOrder="6" precision="1"
+            dataLabel="@Strings.FitRoxTotal" unitLabel="@Strings.FitUnitMin" />
+        <fitField id="7" displayInActivitySummary="true" sortOrder="7" precision="0"
+            dataLabel="@Strings.FitStep" unitLabel="@Strings.FitUnitCm" />
+    </fitContributions>
+</resources>

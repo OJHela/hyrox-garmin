@@ -1,0 +1,17 @@
+<settings>
+    <setting propertyKey="@Properties.roxzone" title="@Strings.SetRoxzone">
+        <settingConfig type="boolean" />
+    </setting>
+    <setting propertyKey="@Properties.stepLengthCm" title="@Strings.SetStep">
+        <settingConfig type="numeric" min="50" max="200" />
+    </setting>
+    <setting propertyKey="@Properties.runDistance" title="@Strings.SetRunDist">
+        <settingConfig type="numeric" min="500" max="1500" />
+    </setting>
+    <setting propertyKey="@Properties.paceSource" title="@Strings.SetPaceSrc">
+        <settingConfig type="list">
+            <listEntry value="0">@Strings.SrcAuto</listEntry>
+            <listEntry value="1">@Strings.SrcCadence</listEntry>
+        </settingConfig>
+    </setting>
+</settings>

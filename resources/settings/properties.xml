@@ -1,0 +1,6 @@
+<properties>
+    <property id="roxzone" type="boolean">true</property>
+    <property id="stepLengthCm" type="number">110</property>
+    <property id="runDistance" type="number">1000</property>
+    <property id="paceSource" type="number">0</property>
+</properties>
